@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Privacy Policy-Whiteboard Kids Drawing & Color Fill Game</title>
   <meta name="description"
-    content="The Whiteboard Kids privacy policy. We don't collect personal information from children. Safe, COPPA-compliant fun for kids and families." />
+    content="The Whiteboard Kids privacy policy: what the app collects, how Magic AI handles photos, ads, and the choices parents have." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
@@ -439,6 +439,10 @@
       line-height: 1.6;
     }
 
+    .tick-list + p {
+      margin-top: .7rem;
+    }
+
     .tick-list li::before {
       content: "✅";
       flex: 0 0 auto;
@@ -613,7 +617,7 @@
       <h1>Our <span class="hl">Privacy</span> Promise 🌈</h1>
       <p class="lede">Kids Drawing &amp; Color Fill Game is a fun, safe place to draw and color. Here's our simple,
         grown-up-friendly promise about how we keep your little artist's privacy protected.</p>
-      <span class="updated">📅 Last updated: June 19, 2026</span>
+      <span class="updated">📅 Last updated: December 15, 2026</span>
     </div>
   </header>
 
@@ -638,38 +642,54 @@
             <span class="p-icon">🧺</span>
             <h2>Information We Collect</h2>
           </div>
+          <p>Children can draw and color without an account. We do <b>not</b> ask for a name, email address, phone number, home address or precise location.</p>
 
-          <h3>🚫 No Personal Information Collection</h3>
-          <p>We do <b>not</b> collect, store, or share any personal information from children. We do not ask for:</p>
-          <ul class="chip-list">
-            <li><span class="x">✕</span> Name</li>
-            <li><span class="x">✕</span> Email address</li>
-            <li><span class="x">✕</span> Phone number</li>
-            <li><span class="x">✕</span> Home address</li>
-            <li><span class="x">✕</span> Photos</li>
-            <li><span class="x">✕</span> Location data</li>
+          <h3>📱 Collected automatically</h3>
+          <p>To run, fix and improve the App, we and the services listed below receive:</p>
+          <ul class="tick-list">
+            <li><span>A <b>random ID</b> created for this installation. It is not your device's advertising ID, which the App does not use.</span></li>
+            <li>Device and app details: device model, Android version, app version, language, country (from the device's language and region settings) and time zone.</li>
+            <li><span>How the App is used, such as screens opened and features tapped, and <b>crash reports</b>.</span></li>
+            <li><span>Whether Premium has been purchased, whether notifications are allowed, and a <b>notification token</b> used to deliver them.</span></li>
+            <li>When the App was first and last used.</li>
           </ul>
-          <div class="callout">
-            <span class="big">🎨</span>
-            <span>Children can use our games without providing <b>any</b> personal information-just pick a color and
-              start creating!</span>
-          </div>
+          <p>Online services also receive an IP address, as with any internet connection.</p>
 
-          <h3>📊 Non-Personal Information</h3>
-          <p>We may collect limited non-personal information automatically, such as <b>app usage data</b> (for example,
-            game performance and crash reports).</p>
-          <p>This information is used <b>only</b> to improve app performance and user experience. It does not identify
-            any individual child.</p>
-          <p>Our app is designed for children, and we do not knowingly collect personal information from children.</p>
+          <h3>🎨 Drawings and photos</h3>
+          <p>Drawings, coloring pages and photos are kept on your device. We do not receive them, except as described in “Magic AI and Photos” below. If device backup is turned on, Android may include App data in your own Google backup.</p>
+        </section>
+
+        <!-- Magic AI and Photos -->
+        <section class="policy-card" style="--pc:var(--purple)">
+          <div class="head">
+            <span class="p-icon">✨</span>
+            <h2>Magic AI and Photos</h2>
+          </div>
+          <p>Magic AI is a Premium feature that turns a photo into a coloring page. Normally this happens entirely on your device.</p>
+          <p>In versions that offer it, a parent or guardian can turn on <b>Magic AI Online</b>, which draws more detailed pages. It is <b>off</b> until a grown-up turns it on. When it is on:</p>
+          <ul class="tick-list">
+            <li>A reduced-size copy of the chosen photo is sent over an encrypted connection to our server, hosted by Cloudflare, where an AI model draws the page.</li>
+            <li>We do not store the photo or the finished page on our server, and we do not use them to train AI. The finished page is saved on your device.</li>
+            <li>Location and other details saved inside the photo file are removed before it is sent.</li>
+            <li><span>The App first checks each photo on your device. If it detects a person, the photo is <b>not sent</b> and the page is drawn on your device. This check is automatic and may occasionally miss someone, so please choose photos of toys, pets and objects.</span></li>
+            <li>To limit daily use, we send a random ID that changes every day. Google Play Integrity is used to confirm that requests come from our App.</li>
+          </ul>
+          <p>You can turn Magic AI Online off at any time in Settings. Pages are created by AI and may contain mistakes. Use the <b>Report</b> button on the preview to tell us about an unsuitable page.</p>
         </section>
 
         <!-- Advertisements -->
         <section class="policy-card" style="--pc:var(--orange)">
           <div class="head">
-            <span class="p-icon">🚫</span>
+            <span class="p-icon">📺</span>
             <h2>Advertisements</h2>
           </div>
-          <p>Our app does <b>not</b> display third-party advertisements. No pop-ups, no surprises-just creative fun.</p>
+          <p>The free version may show ads provided by <b>Google AdMob</b>. We ask for ads suitable for children:</p>
+          <ul class="tick-list">
+            <li><span>Ad requests are marked as <b>child-directed</b>, so ads are not personalized.</span></li>
+            <li><span>Ads are limited to content rated <b>G</b> (general audiences).</span></li>
+            <li>The App does not use the device's advertising ID.</li>
+          </ul>
+          <p>To deliver and measure ads, Google may receive information such as an IP address and device details. Premium removes ads.</p>
         </section>
 
         <!-- Third-Party Services -->
@@ -678,23 +698,27 @@
             <span class="p-icon">🤝</span>
             <h2>Third-Party Services</h2>
           </div>
-          <p>This app uses <b>Firebase (by Google)</b> for crash reporting and analytics. Use of the app is subject to
-            <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</p>
+          <p>These companies process information for us so that the App can work:</p>
+          <ul class="tick-list">
+            <li><span><b>Google</b>: Firebase (analytics, crash reports, database, notifications and app verification), AdMob, ML Kit and Google Play. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Privacy Policy</a></span></li>
+            <li><span><b>RevenueCat</b>: checks Premium purchases, using an anonymous ID and purchase details. Payments are handled by Google Play; we never see card details. <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">Privacy Policy</a></span></li>
+            <li><span><b>Cloudflare</b>: hosts the server for Magic AI Online. <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">Privacy Policy</a></span></li>
+          </ul>
+          <p>We do not sell personal information.</p>
         </section>
 
-        <!-- COPPA -->
+        <!-- Children's Privacy -->
         <section class="policy-card" style="--pc:var(--pink)">
           <div class="head">
             <span class="p-icon">🛡️</span>
-            <h2>Children's Privacy (COPPA Compliance)</h2>
+            <h2>Children's Privacy</h2>
           </div>
-          <p>We comply with the <b>Children's Online Privacy Protection Act (COPPA)</b> and other applicable child
-            privacy laws.</p>
+          <p>The App is made for children, and we design it with the <b>Children's Online Privacy Protection Act (COPPA)</b> and similar laws in mind.</p>
           <ul class="tick-list">
-            <li>We do not knowingly collect personal information from children under 13.</li>
-            <li>If we become aware that personal information has been collected unintentionally, we will delete it
-              immediately.</li>
-            <li>Parents may contact us at any time regarding their child's privacy.</li>
+            <li>We collect only what is described on this page and do not ask children for contact details.</li>
+            <li>Purchases, outside links and turning on Magic AI Online sit behind a question for grown-ups.</li>
+            <li>Parents can ask what information we hold, ask us to delete it, or ask us to stop collecting it, by writing to the address below.</li>
+            <li>Uninstalling the App removes its data from the device, except pictures saved to the gallery and any copy in your own Google backup.</li>
           </ul>
         </section>
 
